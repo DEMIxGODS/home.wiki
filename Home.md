@@ -35,4 +35,5 @@ Voor PowerPoint raad ik de add-on Office Timeline aan. Hiermee kunt je eenvoudig
 In Word is het handig om AutoCorrect aan te passen, zodat veelgebruikte namen of termen automatisch goed gespeld worden.
 
 Hopelijk helpt dit advies bij het verder gebruiken en onderhouden van de laptops.
+
 Met vriendelijke groet,
